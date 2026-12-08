@@ -1,0 +1,389 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4CA7C4FE89D748BCB61B6FBD /* AnalyticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67EC94F4607B4BA2909815D2 /* AnalyticsViewModel.swift */; };
+		0236658E0B2445759828B574 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79C390B425AA4F4DA2E1786A /* AppStore.swift */; };
+		6284962098DC4AFBBCE5D3F5 /* BudgetsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9497293B26D34BEBAE294C56 /* BudgetsViewModel.swift */; };
+		41FB1BBACED04839A17DDF8F /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FDCF599D05F428F88B15564 /* DashboardViewModel.swift */; };
+		5FFB08991D074DABB8A7E6FA /* TransactionFormViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DB34EFB1A0B4D88968DFFBE /* TransactionFormViewModel.swift */; };
+		22F7AD6A0EC24E409E1D27D3 /* TransactionsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A114E28A5123410B979216E5 /* TransactionsViewModel.swift */; };
+		BEEE466F63704BF78E51D168 /* MonetaTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40454A0155474BC19276755E /* MonetaTheme.swift */; };
+		906C0A28064C4A79983F3052 /* FinancePersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C10EA634B543EAA390BF70 /* FinancePersistenceService.swift */; };
+		BE27DB43FDE54ECFBD8DCA52 /* CurrencyFormatterService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B16A161F0A52417CA6BEC9C7 /* CurrencyFormatterService.swift */; };
+		C5691821E89345F2845324A4 /* FinancialCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A977E584622A4E6EA4AC09B3 /* FinancialCalculator.swift */; };
+		AB79A2D51FBD466990D61530 /* TransactionValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDBE0599ABBD412797E4B36B /* TransactionValidator.swift */; };
+		114E745B96374E76954CDEDB /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99823825FB6447A68CAB21C6 /* MainTabView.swift */; };
+		4C204898A5814CBF882286DD /* MonetaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01D231F9F9CE4F9D93608982 /* MonetaApp.swift */; };
+		C990A5E3854047C686916363 /* AccountModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D11D977924A42D7AB558B42 /* AccountModels.swift */; };
+		F1EB8A0D523A4C9CBA822D8E /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2323D8F4686F48ADA62EEDC4 /* AppPreferences.swift */; };
+		339891426EA74D4286E6A6FA /* BudgetModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60AC581F1E884A33B347B3DF /* BudgetModels.swift */; };
+		09109B1ABA624990B1DAD9A5 /* DemoDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFE9B735DD4145FEBFB752FA /* DemoDataProvider.swift */; };
+		1F0C86D7A81A4357A7C0E138 /* TransactionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E98BDFF758F449BA068C32C /* TransactionModels.swift */; };
+		72632545D755473ABA3DA55D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14C456F9D15A414C80A24000 /* SettingsView.swift */; };
+		39D16CCFD8EB4E439D629A0D /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD61E1ECA7EF4AC8BB247D1B /* DashboardView.swift */; };
+		135D82DEFB1A4B8CABAFDC17 /* BudgetProgressRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34C1EAD32309428A9FC4B454 /* BudgetProgressRowView.swift */; };
+		3BF67E77454242329C950E5B /* CategoryBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6B6E8C27CA480BAA899362 /* CategoryBadgeView.swift */; };
+		9093ADA3F5B54199B6B10557 /* StateBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 889E24780B084A3AA2CBE80E /* StateBannerView.swift */; };
+		029242AE675C44A2B4FE28E2 /* TransactionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D6C065232B94EA8AADBF652 /* TransactionRowView.swift */; };
+		D0D9562A842F46D09A7BC296 /* TransactionFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC9F596BB87E4BC79A1D7F40 /* TransactionFormView.swift */; };
+		AFA88839C0AB47F5A492DB2F /* TransactionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8968A084068A4C058F8DBD4A /* TransactionsView.swift */; };
+		B13D53787B2D4C46BEE2AABF /* BudgetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99B1D6E07B046979B70DB6D /* BudgetsView.swift */; };
+		86D4F85EDA784DD88C872323 /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D75757FCA7684A4B9A42D810 /* AnalyticsView.swift */; };
+		0DD1CFE2CCAA4714A357C869 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 114C36E3155D4F03A47A85FF /* Assets.xcassets */; };
+		4F2E23F50DAE45A6A3A81C37 /* FinancialCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6504AF1CCDA942BCB8BB184E /* FinancialCalculatorTests.swift */; };
+		56857AAE83A34471B2D15F0C /* PersistenceAndStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D342F45BC8454A868296CBEF /* PersistenceAndStoreTests.swift */; };
+		5D11D3299B1C4865B836B855 /* TransactionValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E09AA0A98350474794544887 /* TransactionValidatorTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D50EBFD98B9A44E5A9139A94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 64EB5A1CA7B7453DB4BC3214 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6F7754C2E0DE4C6C8ABE70B8;
+			remoteInfo = Moneta;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		5FBE3A6AAB634E3793FAB04B /* Moneta.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Moneta.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		43BA983F7B67404997780EAE /* MonetaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MonetaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		67EC94F4607B4BA2909815D2 /* AnalyticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnalyticsViewModel.swift"; path = "Moneta/ViewModels/AnalyticsViewModel.swift"; sourceTree = "<group>"; };
+		79C390B425AA4F4DA2E1786A /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppStore.swift"; path = "Moneta/ViewModels/AppStore.swift"; sourceTree = "<group>"; };
+		9497293B26D34BEBAE294C56 /* BudgetsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BudgetsViewModel.swift"; path = "Moneta/ViewModels/BudgetsViewModel.swift"; sourceTree = "<group>"; };
+		7FDCF599D05F428F88B15564 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DashboardViewModel.swift"; path = "Moneta/ViewModels/DashboardViewModel.swift"; sourceTree = "<group>"; };
+		6DB34EFB1A0B4D88968DFFBE /* TransactionFormViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TransactionFormViewModel.swift"; path = "Moneta/ViewModels/TransactionFormViewModel.swift"; sourceTree = "<group>"; };
+		A114E28A5123410B979216E5 /* TransactionsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TransactionsViewModel.swift"; path = "Moneta/ViewModels/TransactionsViewModel.swift"; sourceTree = "<group>"; };
+		40454A0155474BC19276755E /* MonetaTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MonetaTheme.swift"; path = "Moneta/Core/DesignSystem/MonetaTheme.swift"; sourceTree = "<group>"; };
+		66C10EA634B543EAA390BF70 /* FinancePersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FinancePersistenceService.swift"; path = "Moneta/Core/Persistence/FinancePersistenceService.swift"; sourceTree = "<group>"; };
+		B16A161F0A52417CA6BEC9C7 /* CurrencyFormatterService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CurrencyFormatterService.swift"; path = "Moneta/Core/Services/CurrencyFormatterService.swift"; sourceTree = "<group>"; };
+		A977E584622A4E6EA4AC09B3 /* FinancialCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FinancialCalculator.swift"; path = "Moneta/Core/Services/FinancialCalculator.swift"; sourceTree = "<group>"; };
+		DDBE0599ABBD412797E4B36B /* TransactionValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TransactionValidator.swift"; path = "Moneta/Core/Services/TransactionValidator.swift"; sourceTree = "<group>"; };
+		99823825FB6447A68CAB21C6 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MainTabView.swift"; path = "Moneta/App/MainTabView.swift"; sourceTree = "<group>"; };
+		01D231F9F9CE4F9D93608982 /* MonetaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MonetaApp.swift"; path = "Moneta/App/MonetaApp.swift"; sourceTree = "<group>"; };
+		3D11D977924A42D7AB558B42 /* AccountModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AccountModels.swift"; path = "Moneta/Models/AccountModels.swift"; sourceTree = "<group>"; };
+		2323D8F4686F48ADA62EEDC4 /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppPreferences.swift"; path = "Moneta/Models/AppPreferences.swift"; sourceTree = "<group>"; };
+		60AC581F1E884A33B347B3DF /* BudgetModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BudgetModels.swift"; path = "Moneta/Models/BudgetModels.swift"; sourceTree = "<group>"; };
+		AFE9B735DD4145FEBFB752FA /* DemoDataProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DemoDataProvider.swift"; path = "Moneta/Models/DemoDataProvider.swift"; sourceTree = "<group>"; };
+		5E98BDFF758F449BA068C32C /* TransactionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TransactionModels.swift"; path = "Moneta/Models/TransactionModels.swift"; sourceTree = "<group>"; };
+		14C456F9D15A414C80A24000 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsView.swift"; path = "Moneta/Views/Settings/SettingsView.swift"; sourceTree = "<group>"; };
+		DD61E1ECA7EF4AC8BB247D1B /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DashboardView.swift"; path = "Moneta/Views/Dashboard/DashboardView.swift"; sourceTree = "<group>"; };
+		34C1EAD32309428A9FC4B454 /* BudgetProgressRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BudgetProgressRowView.swift"; path = "Moneta/Views/Components/BudgetProgressRowView.swift"; sourceTree = "<group>"; };
+		DE6B6E8C27CA480BAA899362 /* CategoryBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CategoryBadgeView.swift"; path = "Moneta/Views/Components/CategoryBadgeView.swift"; sourceTree = "<group>"; };
+		889E24780B084A3AA2CBE80E /* StateBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StateBannerView.swift"; path = "Moneta/Views/Components/StateBannerView.swift"; sourceTree = "<group>"; };
+		0D6C065232B94EA8AADBF652 /* TransactionRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TransactionRowView.swift"; path = "Moneta/Views/Components/TransactionRowView.swift"; sourceTree = "<group>"; };
+		EC9F596BB87E4BC79A1D7F40 /* TransactionFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TransactionFormView.swift"; path = "Moneta/Views/Transactions/TransactionFormView.swift"; sourceTree = "<group>"; };
+		8968A084068A4C058F8DBD4A /* TransactionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TransactionsView.swift"; path = "Moneta/Views/Transactions/TransactionsView.swift"; sourceTree = "<group>"; };
+		F99B1D6E07B046979B70DB6D /* BudgetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BudgetsView.swift"; path = "Moneta/Views/Budgets/BudgetsView.swift"; sourceTree = "<group>"; };
+		D75757FCA7684A4B9A42D810 /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AnalyticsView.swift"; path = "Moneta/Views/Analytics/AnalyticsView.swift"; sourceTree = "<group>"; };
+		114C36E3155D4F03A47A85FF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "Moneta/Resources/Assets.xcassets"; sourceTree = "<group>"; };
+		6504AF1CCDA942BCB8BB184E /* FinancialCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FinancialCalculatorTests.swift"; path = "MonetaTests/FinancialCalculatorTests.swift"; sourceTree = "<group>"; };
+		D342F45BC8454A868296CBEF /* PersistenceAndStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PersistenceAndStoreTests.swift"; path = "MonetaTests/PersistenceAndStoreTests.swift"; sourceTree = "<group>"; };
+		E09AA0A98350474794544887 /* TransactionValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TransactionValidatorTests.swift"; path = "MonetaTests/TransactionValidatorTests.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A588C03CC667427DBADE6474 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		428234BF94BB4E4A8EED957E /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3BCF48A519A247738D3A6825 = {
+			isa = PBXGroup;
+			children = (
+				CB660EB881604F84A3127F69 /* Moneta */,
+				35B6EE95E0634EE584FE81FE /* MonetaTests */,
+				55853D8B0EBF423FB5742183 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CB660EB881604F84A3127F69 /* Moneta */ = {
+			isa = PBXGroup;
+			children = (
+				67EC94F4607B4BA2909815D2,
+				79C390B425AA4F4DA2E1786A,
+				9497293B26D34BEBAE294C56,
+				7FDCF599D05F428F88B15564,
+				6DB34EFB1A0B4D88968DFFBE,
+				A114E28A5123410B979216E5,
+				40454A0155474BC19276755E,
+				66C10EA634B543EAA390BF70,
+				B16A161F0A52417CA6BEC9C7,
+				A977E584622A4E6EA4AC09B3,
+				DDBE0599ABBD412797E4B36B,
+				99823825FB6447A68CAB21C6,
+				01D231F9F9CE4F9D93608982,
+				3D11D977924A42D7AB558B42,
+				2323D8F4686F48ADA62EEDC4,
+				60AC581F1E884A33B347B3DF,
+				AFE9B735DD4145FEBFB752FA,
+				5E98BDFF758F449BA068C32C,
+				14C456F9D15A414C80A24000,
+				DD61E1ECA7EF4AC8BB247D1B,
+				34C1EAD32309428A9FC4B454,
+				DE6B6E8C27CA480BAA899362,
+				889E24780B084A3AA2CBE80E,
+				0D6C065232B94EA8AADBF652,
+				EC9F596BB87E4BC79A1D7F40,
+				8968A084068A4C058F8DBD4A,
+				F99B1D6E07B046979B70DB6D,
+				D75757FCA7684A4B9A42D810,
+				114C36E3155D4F03A47A85FF,
+			);
+			name = Moneta;
+			sourceTree = "<group>";
+		};
+		35B6EE95E0634EE584FE81FE /* MonetaTests */ = {
+			isa = PBXGroup;
+			children = (
+				6504AF1CCDA942BCB8BB184E,
+				D342F45BC8454A868296CBEF,
+				E09AA0A98350474794544887,
+			);
+			name = MonetaTests;
+			sourceTree = "<group>";
+		};
+		55853D8B0EBF423FB5742183 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5FBE3A6AAB634E3793FAB04B /* Moneta.app */,
+				43BA983F7B67404997780EAE /* MonetaTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6F7754C2E0DE4C6C8ABE70B8 /* Moneta */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 49593DB916BC451D9602DD8D;
+			buildPhases = (
+				BD00E0E107A4451FAB7D3731 /* Sources */,
+				A588C03CC667427DBADE6474 /* Frameworks */,
+				15A4E5BA71424357A5980ADA /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = Moneta;
+			productName = Moneta;
+			productReference = 5FBE3A6AAB634E3793FAB04B /* Moneta.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EEA5D4A5E5C44A9898AEEEA7 /* MonetaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 618C4A1C06E94A55BE336FFD;
+			buildPhases = (
+				75F79F7DAAA34344A58159F4 /* Sources */,
+				428234BF94BB4E4A8EED957E /* Frameworks */,
+			);
+			buildRules = ();
+			dependencies = (
+				C6DDEDDB9EEB45C09E7670B1 /* PBXTargetDependency */,
+			);
+			name = MonetaTests;
+			productName = MonetaTests;
+			productReference = 43BA983F7B67404997780EAE /* MonetaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		64EB5A1CA7B7453DB4BC3214 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 05FBC9CDF21F47EF848595E8;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = 3BCF48A519A247738D3A6825;
+			productRefGroup = 55853D8B0EBF423FB5742183 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6F7754C2E0DE4C6C8ABE70B8 /* Moneta */,
+				EEA5D4A5E5C44A9898AEEEA7 /* MonetaTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		15A4E5BA71424357A5980ADA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (0DD1CFE2CCAA4714A357C869 /* Assets.xcassets in Resources */,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BD00E0E107A4451FAB7D3731 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4CA7C4FE89D748BCB61B6FBD,
+				0236658E0B2445759828B574,
+				6284962098DC4AFBBCE5D3F5,
+				41FB1BBACED04839A17DDF8F,
+				5FFB08991D074DABB8A7E6FA,
+				22F7AD6A0EC24E409E1D27D3,
+				BEEE466F63704BF78E51D168,
+				906C0A28064C4A79983F3052,
+				BE27DB43FDE54ECFBD8DCA52,
+				C5691821E89345F2845324A4,
+				AB79A2D51FBD466990D61530,
+				114E745B96374E76954CDEDB,
+				4C204898A5814CBF882286DD,
+				C990A5E3854047C686916363,
+				F1EB8A0D523A4C9CBA822D8E,
+				339891426EA74D4286E6A6FA,
+				09109B1ABA624990B1DAD9A5,
+				1F0C86D7A81A4357A7C0E138,
+				72632545D755473ABA3DA55D,
+				39D16CCFD8EB4E439D629A0D,
+				135D82DEFB1A4B8CABAFDC17,
+				3BF67E77454242329C950E5B,
+				9093ADA3F5B54199B6B10557,
+				029242AE675C44A2B4FE28E2,
+				D0D9562A842F46D09A7BC296,
+				AFA88839C0AB47F5A492DB2F,
+				B13D53787B2D4C46BEE2AABF,
+				86D4F85EDA784DD88C872323,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		75F79F7DAAA34344A58159F4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F2E23F50DAE45A6A3A81C37,
+				56857AAE83A34471B2D15F0C,
+				5D11D3299B1C4865B836B855,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C6DDEDDB9EEB45C09E7670B1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6F7754C2E0DE4C6C8ABE70B8 /* Moneta */;
+			targetProxy = D50EBFD98B9A44E5A9139A94 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6BA76CA540B34578BC70B087 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A4829079D9754158B30088A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		4D22AA77352D4158A6BA551C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Moneta;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moneta.finance;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		CEFBC0569A0B4C7185AA2B2D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Moneta;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moneta.finance;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		4673FF096FB04F65BE56CBDD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moneta.financeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Moneta.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Moneta";
+			};
+			name = Debug;
+		};
+		F37C4A8488A64CB684B0A2A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moneta.financeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Moneta.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Moneta";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		05FBC9CDF21F47EF848595E8 = {isa = XCConfigurationList; buildConfigurations = (6BA76CA540B34578BC70B087, A4829079D9754158B30088A3); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		49593DB916BC451D9602DD8D = {isa = XCConfigurationList; buildConfigurations = (4D22AA77352D4158A6BA551C, CEFBC0569A0B4C7185AA2B2D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		618C4A1C06E94A55BE336FFD = {isa = XCConfigurationList; buildConfigurations = (4673FF096FB04F65BE56CBDD, F37C4A8488A64CB684B0A2A7); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 64EB5A1CA7B7453DB4BC3214 /* Project object */;
+}
