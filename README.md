@@ -43,11 +43,9 @@
 
 ## Screenshots
 
-| Dashboard | Transactions | Budgets | Analytics |
-| :---: | :---: | :---: | :---: |
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Transactions](docs/screenshots/transactions.png) | ![Budgets](docs/screenshots/budgets.png) | ![Analytics](docs/screenshots/analytics.png) |
-
-> See [docs/screenshots/README.md](docs/screenshots/README.md) for instructions on capturing and adding simulator screenshots.
+| Dashboard | Transactions | Budgets | Analytics | Settings |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Transactions](docs/screenshots/transactions.png) | ![Budgets](docs/screenshots/budgets.png) | ![Analytics](docs/screenshots/analytics.png) | ![Settings](docs/screenshots/settings.png) |
 
 ---
 

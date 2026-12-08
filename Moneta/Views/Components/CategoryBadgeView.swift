@@ -37,6 +37,7 @@ struct WorkspaceModePill: View {
         .padding(.vertical, 5)
         .background(MonetaTheme.Colors.surfaceSecondary)
         .clipShape(Capsule())
+        .fixedSize()
         .accessibilityLabel("Active workspace: \(mode.title)")
     }
 }
